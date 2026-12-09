@@ -1,0 +1,41 @@
+RayMath Code Archive License
+Copyright (c) 2024-2026 Ray수학 (github.com/ray-math). All rights reserved except as stated below.
+
+[한국어]
+
+이 저장소의 코드와 문서(이하 "자료")는 학습과 참고를 위해 공개합니다.
+
+허용
+1. 자료를 읽고, 내려받고, 개인 컴퓨터에서 실행해 보는 것
+2. 수업·스터디·개인 학습에서 자료를 설명하거나 일부를 인용하는 것 (출처: Ray수학 표시)
+3. 자료의 아이디어와 기법을 참고해 자신의 새로운 코드나 작품을 만드는 것
+
+금지
+1. 자료로 렌더한 영상·이미지를 그대로 또는 거의 그대로 업로드·배포하는 것
+   (YouTube, Shorts, Reels, TikTok 등 모든 플랫폼, 번역·재녹음·색상 변경판 포함)
+2. 자료나 자료로 만든 결과물을 판매하거나 광고 수익·유료 강의 등 상업적 목적으로 이용하는 것
+3. 자료를 다른 곳에 다시 게시하면서 자신의 것처럼 표시하는 것
+
+위 범위를 넘는 이용은 사전에 Ray수학의 서면 허락이 필요합니다.
+자료는 있는 그대로 제공되며, 이용으로 생긴 결과에 대해 책임지지 않습니다.
+저장소에 포함되지 않은 외부 이미지·아이콘·음원은 이 라이선스의 대상이 아닙니다.
+
+[English]
+
+The code and documents in this repository (the "Materials") are published for learning and reference.
+
+Permitted
+1. Reading, downloading and running the Materials on your own computer.
+2. Explaining or quoting parts of the Materials in classes, study groups or personal study, with credit to "Ray수학".
+3. Using the ideas and techniques in the Materials as a reference for your own new code or works.
+
+Not permitted
+1. Uploading or distributing videos or images rendered from the Materials, as they are or nearly so,
+   on any platform (YouTube, Shorts, Reels, TikTok, etc.), including translated, re-voiced or recolored versions.
+2. Selling the Materials or anything made from them, or using them for any commercial purpose
+   such as ad revenue or paid courses.
+3. Republishing the Materials elsewhere while presenting them as your own.
+
+Any use beyond the above requires prior written permission from Ray수학.
+The Materials are provided "as is", without warranty of any kind.
+Third-party images, icons and audio that are not included in this repository are not covered by this license.
